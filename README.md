@@ -45,12 +45,14 @@ To build an interactive Power BI dashboard that helps HR teams:
 - Removed duplicates.
 - Handled missing values.
 
+
 ### Task 2: KPI Creation
 
 Created KPI cards using DAX:
-- Total Employees
-- Attrition Rate
-- Average Monthly Income
+
+- **Total Employees** = `COUNT(EmployeeNumber)`
+- **Attrition Rate** = `(Employees Left / Total Employees) × 100`
+- **Average Monthly Income** = `AVERAGE(Monthly Income)`
 
 ### Task 3: Dashboard Visualizations
 
@@ -63,6 +65,7 @@ Created KPI cards using DAX:
 | Line Chart | Years at Company vs Attrition |
 | Column Chart | Department vs Employee Attrition |
 | Slicers | Gender & Department |
+|Title | Dashboard header using Text Box: **HR Analytics Dashboard** |
 
 ## 🔍 Key Insights
 
