@@ -17,7 +17,9 @@ To build an interactive Power BI dashboard that helps HR teams:
 
 ## 📷 Dashboard Preview
 
-![HR Analytics Dashboard](HR_Analytics_Dashboard.png)
+<img width="1363" height="768" alt="HR Analytics Dashboard" src="https://github.com/user-attachments/assets/fc2745e4-8484-4a3b-897b-63405eff83ed" />
+
+
 
 ## 📊 Dataset
 
